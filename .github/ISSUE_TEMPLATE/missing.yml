@@ -1,0 +1,14 @@
+name: Something is missing
+description: A cost, a term or a situation it does not cover
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Please leave out names and confidential figures.
+  - type: textarea
+    id: decision
+    attributes: { label: What were you trying to decide? }
+    validations: { required: true }
+  - type: textarea
+    id: missing
+    attributes: { label: What did it leave out? }
+    validations: { required: true }
